@@ -19,6 +19,8 @@ __        __   _     _  __           ___  ____
 							  
 --- Update LauncherOTA for WebKeyOS | GMS ------------------	
 ------------------------------------- G-XDEV v2.2 - 2026 ---
+WKOS-BETA-MA26
+
 EOF
 
 echo ""
