@@ -69,13 +69,13 @@ if [[ "$arch" == "amd64" || "$arch" == "arm" || "$arch" == "arm64" ]]; then
           echo "Downloading LauncherOTA from Release Oficial Github"
           case "$arch" in
               amd64)
-                  launcher_url="https://github.com/XDEVGMS/WKOS/releases/download/main/launcherOTA_linux_amd64"
+                  launcher_url="https://github.com/XDEVGMS/WKMA26/releases/download/MA26/launcherOTA_linux_amd64"
                   ;;
               arm)
-                  launcher_url="https://github.com/XDEVGMS/WKOS/releases/download/main/launcherOTA_linux_arm"
+                  launcher_url="https://github.com/XDEVGMS/WKMA26/releases/download/MA26/launcherOTA_linux_arm"
                   ;;
               arm64)
-                  launcher_url="https://github.com/XDEVGMS/WKOS/releases/download/main/launcherOTA_linux_arm64"
+                  launcher_url="https://github.com/XDEVGMS/WKMA26/releases/download/MA26/launcherOTA_linux_arm64"
                   ;;
               *)
                   echo "Unsupported architecture for LauncherOTA"
