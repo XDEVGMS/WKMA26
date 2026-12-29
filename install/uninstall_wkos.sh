@@ -18,7 +18,7 @@ __        __   _     _  __           ___  ____
                               |___/             
 							  
 WebKeyOS | TENSOR CORE Uninstall GXDEV -- v1.2.1 --
-
+WKOS-BETA-MA26
 Uninstall WebKeyOS?
 
 EOF
