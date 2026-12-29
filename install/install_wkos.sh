@@ -113,7 +113,7 @@ wget -O webkeyos "${download_url}"
 chmod +x webkeyos
 
 # Download the Webpack
-wget -O wkui.tar.gz "https://github.com/XDEVGMS/WKOS/releases/download/main/wkui.tar.gz"
+wget -O wkui.tar.gz "https://github.com/XDEVGMS/WKMA26/releases/download/MA26/wkui.tar.gz"
 
 # Check if the platform is supported for the LauncherOTA
 if [[ "$arch" == "amd64" || "$arch" == "arm" || "$arch" == "arm64" ]]; then
