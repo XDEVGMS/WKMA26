@@ -19,6 +19,8 @@ __        __   _     _  __           ___  ____
 							  
 ----- WebKeyOS | TENSOR CORE Installer GXDEV -----	
 ----- Orange pi ------------- v3.X.X LTS ---------
+WKOS-BETA-MA26
+
 EOF
 
 echo ""
@@ -47,20 +49,34 @@ cd webkeyos || exit
 
 # Run apt-updates Linux
 clear
+echo "*******************"
+echo "WKOS-BETA-MA26"
 echo "Check linux Update"
+echo "*******************"
 ${sudo}apt-get update
 
 clear
+
+echo "*******************"
+echo "WKOS-BETA-MA26"
 echo "Full linux Upgrade"
+echo "*******************"
 ${sudo}apt-get full-upgrade -y
 
 clear
+echo "*************************************"
+echo "WKOS-BETA-MA26"
 echo "Install or Update Net-Tools (Ffmpeg)"
+echo "*************************************"
 ${sudo}apt-get install ffmpeg net-tools -y
 
 clear
+echo "********************************"
+echo "WKOS-BETA-MA26"
 echo "Install or Update Tools (Samba)"
+echo "********************************"
 ${sudo}apt-get install samba -y
+
 clear
 
 # Determine the CPU architecture of the host
@@ -104,7 +120,10 @@ if [[ "$arch" == "amd64" || "$arch" == "arm" || "$arch" == "arm64" ]]; then
   case ${answer:0:1} in
       y|Y )
           # Download the appropriate binary
+		  echo "*************************************************"
+		  echo "WKOS-BETA-MA26"
           echo "Downloading WebKeyOS LauncherOTA from GITHUB/ ..."
+		  echo "**************************************************"
           case "$arch" in
               amd64)
                   launcher_url="https://github.com/XDEVGMS/WKOS/releases/download/main/launcherOTA_linux_amd64"
@@ -122,7 +141,10 @@ if [[ "$arch" == "amd64" || "$arch" == "arm" || "$arch" == "arm64" ]]; then
           if [[ -n "$launcher_url" ]]; then
               wget -O launcher "${launcher_url}"
               chmod +x launcher
+			  echo "******************************************************"
+			  echo "WKOS-BETA-MA26"
               echo "WebKeyOS LauncherOTA has been installed successfully!"
+			  echo "******************************************************"
           fi
           ;;
       * )
@@ -200,10 +222,13 @@ EOF
         ${sudo}systemctl daemon-reload
         ${sudo}systemctl enable webkeyos.service
 		${sudo}systemctl start webkeyos.service
+		echo "WKOS-BETA-MA26"
         echo "WebKeyOS Core v3.X.X LTS installation completed!"
 		ip_address=$(hostname -I | awk '{print $1}')
 		echo "Please continue the system setup at http://$ip_address:$webkeyosport/"
     fi
 else
-	echo "WebKeyOS installation completed! Execute start.sh to startup your WebKeyOS Core system."
+	echo "WKOS-BETA-MA26"
+	echo "WebKeyOS installation completed!"
+	echo "Execute start.sh to startup your WebKeyOS Core system."
 fi
