@@ -1,5 +1,5 @@
 # WKMA26
-WKOS BETA
+WKOS BETA v3.2.1 LTS (Stable) Web UI v4.2.5
 
 Install WKOS from the Terminal for Linux AMD64/ARM General & Raspberry Pi / Orange Pi 2G-iot
 
